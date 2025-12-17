@@ -1,0 +1,45 @@
+.logo{
+    width: 50px;
+    height: 50px;
+}
+.container{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: darkorchid;
+}
+header h1{
+    text-align: center;
+    color:black;
+    margin-bottom:20px;
+    font-weight: 600;
+
+}
+main section{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: rgb(111, 69, 133);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: rgb(126, 38, 129) 10px 10px 10px 10px;
+}
+section h2{
+    color: aliceblue;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.form-label{
+    font-weight: 500;
+}
+.form-control{
+    border-radius: 8px;
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: darkorchid;
+    color: black;
+    text-align: center;
+    padding: 10px 0;
+}
